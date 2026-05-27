@@ -9,7 +9,7 @@ description = "Structured output from any LLM in one line — dict schema or Pyd
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-authors = [{ name = "Bhupendra Gurjar", email = "bgurjar05.bg@gmail.com" }]
+authors = [{ name = "Bhupendra Tale", email = "bgurjar05.bg@gmail.com" }]
 keywords = [
     "llm", "structured-output", "extraction", "pydantic", "claude",
     "anthropic", "openai", "nlp", "ai", "json"
